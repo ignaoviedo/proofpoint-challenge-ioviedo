@@ -1,0 +1,16 @@
+SeriesName,SeasonNumber,EpisodeNumber,EpisodeTitle,AirDate
+The Office,1,1,Pilot,2005-03-24
+,1,2,Diversity Day,2005-03-29
+The Office,2,,,not a date
+Stranger Things,one,-5,Chapter One,2016-07-15
+Breaking Bad,1,1,,2008-99-99
+ Game   of  Thrones , 1, 1, Winter is Coming, Unknown
+game of thrones, 1, 1, , 2011-04-17
+Game of Thrones, 1, 1, Winter is Coming, 2011-04-17
+Black Mirror, invalid, 1, The National Anthem, 2011-12-04
+black mirror, 0, 1, the  national   anthem, Unknown
+Dark, 1, missing, Secrets, Unknown
+dark, 1, 0, secrets, 2017-12-01
+"CSI: Miami",1,1,"Cross Jurisdictions, Part 1",2002-05-09
+Friends, 1, 1, The Pilot, 1994-09-22
+Friends, 1, 1, The Pilot, 1994-09-22

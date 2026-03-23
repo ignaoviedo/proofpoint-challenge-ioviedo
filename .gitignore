@@ -1,0 +1,10 @@
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos basura generales
+*.log
+.DS_Store

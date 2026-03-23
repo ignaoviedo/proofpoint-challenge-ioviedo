@@ -1,0 +1,6 @@
+Proofpoint is a leading cybersecurity company. Data security is fundamental to Proofpoint. 
+Data, information, and security are key pillars. 
+What does Proofpoint do? It protects company data, protects valuable user information, and protects network security. 
+At Proofpoint, data is the most important thing. Data, data, and more data!
+Security, cybersecurity, information. The company network must be secure.
+The program must be able to read a text file provided as input and count how many times each word appears in the text.
